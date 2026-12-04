@@ -1,4 +1,4 @@
-content = r'''<div align="center">
+<div align="center">
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0e75b6&center=true&vCenter=true&width=650&lines=Low-level+%26+Systems+Programming;C+%2F+C%2B%2B+Developer;Graphics+%26+Network+Programming;Learning+by+building+from+scratch;42+Angoul%C3%AAme+%7C+Project-based+learning" alt="Typing SVG" />
@@ -189,8 +189,3 @@ Learning through projects, peer evaluations and continuous improvement.
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:0d1117&height=100&section=footer" alt="Footer" />
 </div>
-'''
-path = "/mnt/data/README.md"
-with open(path, "w", encoding="utf-8", newline="\n") as f:
-    f.write(content)
-print(path, len(content), "bytes")
